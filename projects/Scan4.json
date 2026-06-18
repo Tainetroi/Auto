@@ -1,0 +1,124 @@
+{
+  "steps": [
+    {
+      "name": "1",
+      "template_path": "templates/1_1781359930.png",
+      "action": "click",
+      "text": "",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.65,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    },
+    {
+      "name": "2",
+      "template_path": "templates/2_1781359935.png",
+      "action": "click",
+      "text": "",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.65,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    },
+    {
+      "name": "3",
+      "template_path": "templates/3_1781359939.png",
+      "action": "click",
+      "text": "",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.65,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    },
+    {
+      "name": "4",
+      "template_path": "templates/4_1781359943.png",
+      "action": "click",
+      "text": "",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.65,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    },
+    {
+      "name": "5",
+      "template_path": "templates/5_1781359947.png",
+      "action": "click",
+      "text": "",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.65,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    },
+    {
+      "name": "6",
+      "template_path": "templates/6_1781360626.png",
+      "action": "hotkey",
+      "text": "ctrl+a",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.65,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    },
+    {
+      "name": "7",
+      "template_path": "",
+      "action": "type",
+      "text": "ABC1_asd10-{counter:001:3}-001.docx",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.65,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    },
+    {
+      "name": "8",
+      "template_path": "templates/8_1781359976.png",
+      "action": "click",
+      "text": "",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.65,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    },
+    {
+      "name": "9",
+      "template_path": "",
+      "action": "type",
+      "text": "Alt+f",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.5,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    },
+    {
+      "name": "10",
+      "template_path": "templates/10_1781359984.png",
+      "action": "click",
+      "text": "",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.65,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    }
+  ]
+}

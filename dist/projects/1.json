@@ -1,0 +1,28 @@
+{
+  "steps": [
+    {
+      "name": "1",
+      "template_path": "templates/1_1781533230.png",
+      "action": "click",
+      "text": "",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.8,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    },
+    {
+      "name": "2",
+      "template_path": "templates/2_1781533244.png",
+      "action": "click",
+      "text": "",
+      "offset_x": 0,
+      "offset_y": 0,
+      "confidence": 0.8,
+      "timeout": 10.0,
+      "scroll_amount": 3,
+      "wait_seconds": 0.0
+    }
+  ]
+}
